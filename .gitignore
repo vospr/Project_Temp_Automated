@@ -70,3 +70,8 @@ install.sh
 # =============================================================================
 # Note: .beads/ has its own .gitignore that handles database files
 # and keeps issues.jsonl, metadata.json, config file as source of truth
+
+# Gas Town (added by gt)
+.runtime/
+.claude/commands/
+.logs/

@@ -23,7 +23,14 @@
       "Bash(sleep 3:*)",
       "Bash(export:*)",
       "WebFetch(domain:gastown.dev)",
-      "Bash(gt version:*)"
+      "Bash(gt version:*)",
+      "Bash(gt prime:*)",
+      "Bash(gt mail:*)",
+      "Bash(gt mol:*)",
+      "Bash(bd ready:*)",
+      "Bash(bd show:*)",
+      "Bash(bd update:*)",
+      "Bash(bd list:*)"
     ]
   }
 }
