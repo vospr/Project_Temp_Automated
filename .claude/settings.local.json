@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(done)",
+      "Bash(test:*)",
+      "Bash(wc:*)",
+      "Bash(find:*)",
+      "Bash(docker mcp:*)",
+      "Bash(echo:*)",
+      "Bash(beads:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(go version:*)",
+      "Bash(git:*)",
+      "Bash(go install:*)",
+      "Bash(bd version:*)",
+      "Bash(cd:*)",
+      "Bash(dolt version:*)",
+      "Bash(tail:*)",
+      "Bash(echo Checking if server is ready...:*)",
+      "Bash(sleep 3:*)",
+      "Bash(export:*)",
+      "WebFetch(domain:gastown.dev)",
+      "Bash(gt version:*)"
+    ]
+  }
+}
